@@ -1,5 +1,5 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "rank": "細かなキズあり",
  "stale_excluded": [
   "(2026-05-08)",
@@ -48,6 +48,21 @@
   },
   "iPhone 17 256GB": {
    "price": 105300,
+   "vendor": "ウインク買取.COM",
+   "updated": "2026-12-09"
+  },
+  "iPhone 16 Pro Max 1024GB": {
+   "price": 146700,
+   "vendor": "ウインク買取.COM",
+   "updated": "2026-12-09"
+  },
+  "iPhone 16 Pro Max 512GB": {
+   "price": 138600,
+   "vendor": "ウインク買取.COM",
+   "updated": "2026-12-09"
+  },
+  "iPhone 16 Pro Max 256GB": {
+   "price": 124200,
    "vendor": "ウインク買取.COM",
    "updated": "2026-12-09"
   },
